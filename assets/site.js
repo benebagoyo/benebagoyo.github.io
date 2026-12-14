@@ -230,6 +230,7 @@
     root.dataset.lang = lang; // CSS uses this to hide the other language
     root.lang = lang; // tells screen readers and translators which language the page is in
     $$('[data-aria-en]').forEach((el) => el.setAttribute('aria-label', el.dataset[lang === 'es' ? 'ariaEs' : 'ariaEn'])); // swap spoken labels
+    $$('img[data-alt-es]').forEach((el) => { if (!el.dataset.altEn) el.dataset.altEn = el.alt; el.alt = lang === 'es' ? el.dataset.altEs : el.dataset.altEn; }); // swap image descriptions; the English one is kept the first time
     const title = document.body.dataset[lang === 'es' ? 'titleEs' : 'titleEn']; // page title in this language
     if (title) document.title = title; // browser tab text
     if (copyBtn) copyBtn.textContent = t().copy; // copy button label

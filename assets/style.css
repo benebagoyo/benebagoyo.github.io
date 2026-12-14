@@ -204,6 +204,7 @@ button, a { -webkit-tap-highlight-color: transparent; } /* no grey flash when ta
 .tbl th { text-align: left; font-weight: 600; font-size: var(--fs-xs); color: var(--muted); padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); } /* column heading */
 .tbl td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; } /* table cell */
 .tbl tr:last-child td { border-bottom: 0; } /* no line under the last row */
+.tbl-text { font-variant-numeric: normal; } /* tables of words: normal spacing around commas and full stops */
 .tbl-note { font-size: var(--fs-xs); color: var(--muted); margin: 0 0 24px; } /* note under a table */
 .keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px 24px; margin: 4px 0 0; } /* key numbers side by side */
 .keys dt { font-size: var(--fs-xs); font-weight: 600; color: var(--muted); margin-bottom: 2px; } /* what the number is */
@@ -258,6 +259,15 @@ button, a { -webkit-tap-highlight-color: transparent; } /* no grey flash when ta
 .layer-text { font-size: var(--fs-xs); color: var(--muted); line-height: 1.4; } /* what the layer does */
 .layer-tier { margin-top: auto; font-size: var(--fs-xs); font-weight: 600; color: var(--teal); } /* free or full version */
 .panel-status { display: none; } /* status line inside a card; only needed on phones, where the tabs are hidden */
+.screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } /* phone screenshots side by side */
+.screens img { display: block; width: 100%; height: auto; border-radius: 22px; box-shadow: 0 0 0 1px var(--glass-border), var(--glass-shadow); } /* one screenshot, rounded like a phone */
+.screens-sm { max-width: 380px; gap: 10px; } /* smaller row inside a front-page card */
+.screens-sm img { border-radius: 14px; } /* smaller corners at the smaller size */
+.case-cover .screens { max-width: 820px; margin: 0 auto; padding: 8px 4px 0; } /* screens on a project page, centred so they don't get too tall */
+.chart .bar.soft { opacity: 0.32; } /* pale bar part: an assumed range, not a measurement */
+.video-pair { display: grid; grid-template-columns: minmax(0, 2.37fr) minmax(0, 1fr); gap: 12px; align-items: start; margin: 24px 0; } /* 4:3 and 9:16 videos side by side at equal heights */
+.video-pair .figure { margin: 0; } /* the pair sets its own spacing */
+.figure video { display: block; width: 100%; height: auto; border-radius: calc(var(--radius-card) - 12px); background: var(--chart-bg); } /* video fills its frame with rounded corners */
 
 /* ---------- Project pages: cover and method strip ---------- */
 .case-cover { margin: 0 0 56px; padding: 20px 20px 12px; } /* key result chart under the title */
@@ -436,6 +446,10 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 56px; } /* bottom of
   .chart.mini .cell-n { font-size: 26px; } /* counts in the classification grid */
   .result { padding: 16px 16px 18px; } /* tighter card padding */
   .method-strip { grid-template-columns: minmax(0, 1fr); } /* methods stacked */
+  .video-pair { grid-template-columns: minmax(0, 1fr); } /* videos stacked on phones */
+  .video-pair .figure:last-child { max-width: 300px; } /* vertical video doesn't fill a whole phone screen */
+  .screens { gap: 8px; } /* tighter gap between phone screens */
+  .screens img { border-radius: 12px; } /* smaller corners on small screens */
   .case-cover { padding: 12px 8px 8px; } /* slimmer cover frame */
   .facts { grid-template-columns: 1fr; gap: 4px; } /* labels above answers */
   .facts dd { margin-bottom: 12px; } /* space between fact pairs */
