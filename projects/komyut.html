@@ -4,9 +4,9 @@
 <meta charset="utf-8"> <!-- text encoding so accents (á, ñ) display correctly -->
 <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- makes the layout fit phone screens -->
 <title>Komyut: an app to live more of your city | Benedict Bagoyo</title> <!-- text shown in the browser tab -->
-<meta name="description" content="A mobile app prototype, built with AI agents, that shows young people in Madrid how much of their city they actually live, using data that never leaves their phone."> <!-- summary shown in search results -->
+<meta name="description" content="How I designed, pitched and am building Komyut, an app that shows young people in Madrid how much of their city they live, with location data that never leaves the phone."> <!-- summary shown in search results -->
 <meta property="og:title" content="Komyut: an app to live more of your city | Benedict Bagoyo"> <!-- title shown when the link is shared -->
-<meta property="og:description" content="A mobile app prototype, built with AI agents, that shows young people in Madrid how much of their city they actually live, using data that never leaves their phone."> <!-- description shown with shared links -->
+<meta property="og:description" content="How I designed, pitched and am building Komyut, an app that shows young people in Madrid how much of their city they live, with location data that never leaves the phone."> <!-- description shown with shared links -->
 <meta property="og:type" content="article"> <!-- tells social sites this is an article -->
 <meta name="theme-color" content="#F2F5F3"> <!-- colours the phone's browser bar; the script keeps it in sync with the theme -->
 <link rel="icon" href="../assets/clover.svg" type="image/svg+xml"> <!-- clover icon in the browser tab -->
@@ -63,19 +63,227 @@
         <span aria-current="page">Komyut</span> <!-- this page -->
       </nav> <!-- end trail -->
       <h1><span class="en">Komyut: an app to live more of your city</span><span class="es">Komyut: una app para vivir más tu ciudad</span></h1> <!-- project title -->
-      <p class="case-lede"><span class="en">A mobile app prototype, built with AI agents, that shows young people in Madrid how much of their city they actually live, using data that never leaves their phone.</span><span class="es">Un prototipo de app móvil, construido con agentes de IA, que muestra a los jóvenes de Madrid cuánto viven realmente su ciudad, con datos que nunca salen de su móvil.</span></p> <!-- one-paragraph summary -->
+      <p class="case-lede"><span class="en">A mobile app that shows 18–30-year-olds in Madrid how much of their city they actually live, using location data that never leaves their phone, and suggests free places they haven't been. I designed the product, took it through two marketing pitches at university, and I'm building the prototype.</span><span class="es">Una app móvil que muestra a jóvenes de 18 a 30 años en Madrid cuánto viven realmente su ciudad, con datos de ubicación que nunca salen del móvil, y les sugiere sitios gratuitos donde no han estado. Diseñé el producto, lo defendí en dos presentaciones de marketing en la universidad y estoy construyendo el prototipo.</span></p> <!-- one-paragraph summary -->
       <dl class="meta glass"> <!-- key facts in a glass strip -->
-        <div><dt><span class="en">Status</span><span class="es">Estado</span></dt><dd><span class="status-line"><span class="status status-progress"><span class="en">In progress</span><span class="es">En curso</span></span></span></dd></div> <!-- project status -->
-        <div><dt><span class="en">Built with</span><span class="es">Construido con</span></dt><dd>Claude Code, MCP</dd></div> <!-- tools used -->
-        <div><dt><span class="en">Platform</span><span class="es">Plataforma</span></dt><dd><span class="en">iOS first, Android later</span><span class="es">Primero iOS, después Android</span></dd></div> <!-- where it will run -->
-        <div><dt><span class="en">Team</span><span class="es">Equipo</span></dt><dd><span class="en">Individual</span><span class="es">Individual</span></dd></div> <!-- who did it -->
+        <div><dt><span class="en">Status</span><span class="es">Estado</span></dt><dd><span class="status-line"><span class="status status-progress"><span class="en">In progress</span><span class="es">En curso</span></span><span class="year">2026</span></span></dd></div> <!-- project status and year -->
+        <div><dt><span class="en">Built with</span><span class="es">Construido con</span></dt><dd><span class="en">Figma, Claude Code, MCP; Android and iOS</span><span class="es">Figma, Claude Code, MCP; Android e iOS</span></dd></div> <!-- tools used and platforms -->
+        <div><dt><span class="en">Pitched in</span><span class="es">Presentado en</span></dt><dd><span class="en">Business and Marketing Fundamentals, UCM</span><span class="es">Fundamentos de Empresa y Marketing, UCM</span></dd></div> <!-- the class where it was pitched -->
+        <div><dt><span class="en">Team</span><span class="es">Equipo</span></dt><dd><span class="en">App: individual. Pitches: with Daniel Barbero</span><span class="es">App: individual. Presentaciones: con Daniel Barbero</span></dd></div> <!-- who did what -->
       </dl> <!-- end facts -->
+      <div class="actions"> <!-- links to the two decks -->
+        <a class="btn" href="../assets/docs/komyut-practica-01.pdf"><span class="en">Pitch 1: strategy (PDF)</span><span class="es">Presentación 1: estrategia (PDF)</span></a> <!-- first class deck, in Spanish -->
+        <a class="btn btn-ghost" href="../assets/docs/komyut-practica-02.pdf"><span class="en">Pitch 2: campaign (PDF)</span><span class="es">Presentación 2: campaña (PDF)</span></a> <!-- second class deck, in Spanish -->
+        <span class="alt-lang en">Both decks are in Spanish.</span> <!-- language note, English mode only -->
+      </div> <!-- end links -->
     </section> <!-- end top section -->
 
-    <div class="callout glass soon"> <!-- placeholder until the case study is written -->
-      <p><span class="en">Case study coming soon</span><span class="es">Caso de estudio próximamente</span></p> <!-- label -->
-      <p><span class="en">The prototype screens and how I built Komyut with AI agents will appear here shortly.</span><span class="es">Aquí aparecerán pronto las pantallas del prototipo y cómo construí Komyut con agentes de IA.</span></p> <!-- what is coming -->
-    </div> <!-- end placeholder -->
+    <figure class="case-cover glass"> <!-- cover: three prototype screens -->
+      <div class="screens"> <!-- row of phone screens -->
+        <img src="../assets/img/komyut-week.webp" width="600" height="1305" alt="Week screen: 86 of 120 minutes in nature, a variety index of 0.64, three new places and two hours in shared spaces" data-alt-es="Pantalla de semana: 86 de 120 minutos en la naturaleza, índice de variedad de 0,64, tres lugares nuevos y dos horas en espacios compartidos"> <!-- weekly summary screen -->
+        <img src="../assets/img/komyut-map.webp" width="600" height="1305" alt="Map screen: a heat map of where you spend time, with dashed pins for nearby places you haven't visited" data-alt-es="Pantalla de mapa: mapa de calor de dónde pasas el tiempo, con pines discontinuos para sitios cercanos que no has visitado"> <!-- heat map screen -->
+        <img src="../assets/img/komyut-ideas.webp" width="600" height="1305" alt="Ideas screen: free suggestions chosen on the phone, such as the Sunday market at Matadero Madrid" data-alt-es="Pantalla de ideas: sugerencias gratuitas elegidas en el móvil, como el mercado del domingo de Matadero Madrid"> <!-- suggestions screen -->
+      </div> <!-- end screens -->
+      <figcaption><span class="en">Three of the five tabs in the Figma prototype: Week, Map and Ideas. The app is in Spanish because it launches in Madrid; every number on screen is simulated.</span><span class="es">Tres de las cinco pestañas del prototipo en Figma: Semana, Mapa e Ideas. Todos los datos que aparecen son simulados.</span></figcaption> <!-- cover caption -->
+    </figure> <!-- end cover -->
+
+    <div class="case-body"> <!-- contents list plus write-up -->
+      <nav class="toc" data-spy data-aria-en="On this page" data-aria-es="En esta página"> <!-- contents list; highlights the section you are reading -->
+        <p><span class="en">On this page</span><span class="es">En esta página</span></p> <!-- list heading -->
+        <a href="#problem"><span class="en">The problem</span><span class="es">El problema</span></a> <!-- jumps to "The problem" -->
+        <a href="#product"><span class="en">The product</span><span class="es">El producto</span></a> <!-- jumps to "The product" -->
+        <a href="#strategy"><span class="en">Pitch 1: strategy</span><span class="es">Presentación 1: estrategia</span></a> <!-- jumps to the first pitch -->
+        <a href="#campaign"><span class="en">Pitch 2: campaign</span><span class="es">Presentación 2: campaña</span></a> <!-- jumps to the second pitch -->
+        <a href="#spot"><span class="en">The spot</span><span class="es">El spot</span></a> <!-- jumps to the video -->
+        <a href="#method"><span class="en">How I worked</span><span class="es">Cómo trabajé</span></a> <!-- jumps to "How I worked" -->
+        <a href="#next-steps"><span class="en">Next steps</span><span class="es">Próximos pasos</span></a> <!-- jumps to "Next steps" -->
+      </nav> <!-- end contents list -->
+      <article class="prose"> <!-- the write-up -->
+
+        <section id="problem"> <!-- section: The problem -->
+          <h2><span class="en">The problem</span><span class="es">El problema</span></h2> <!-- section heading -->
+          <p class="en">Many young people who move to Madrid to study or work end up living in three places: home, class or the office, and the supermarket. The name comes from there: “komyut” is the Tagalog loanword for <i>commute</i>, and there is more to a city than the daily trip.</p><p class="es">Muchos jóvenes que llegan a Madrid para estudiar o trabajar acaban viviendo en tres sitios: casa, la facultad o la oficina, y el supermercado. De ahí el nombre: «komyut» es el anglicismo en tagalo para <i>commute</i>, el trayecto diario, y en la ciudad hay mucho más que ese trayecto.</p> <!-- paragraph -->
+          <figure class="figure glass"> <!-- chart frame -->
+            <svg class="chart mini" viewBox="0 0 520 108" role="img" data-aria-en="Unwanted loneliness in Spain: 34.6% of 18 to 24-year-olds against 20% of the general population" data-aria-es="Soledad no deseada en España: 34,6 % de los jóvenes de 18 a 24 años frente al 20 % de la población general"> <!-- chart; its spoken name switches with the language -->
+            <text class="axis en" x="185" y="35" text-anchor="end">Aged 18–24</text> <!-- row label (English) -->
+            <text class="axis es" x="185" y="35" text-anchor="end">De 18 a 24 años</text> <!-- row label (Spanish) -->
+            <rect class="bar" x="195" y="14" width="230.7" height="32" rx="4"/> <!-- bar: 34.6%, scaled so 45% fills 300 units -->
+            <text class="label en" x="433.7" y="35">34.6%</text> <!-- value (English) -->
+            <text class="label es" x="433.7" y="35">34,6 %</text> <!-- value (Spanish) -->
+            <text class="axis en" x="185" y="81" text-anchor="end">General population</text> <!-- row label (English) -->
+            <text class="axis es" x="185" y="81" text-anchor="end">Población general</text> <!-- row label (Spanish) -->
+            <rect class="bar neg" x="195" y="60" width="133.3" height="32" rx="4"/> <!-- bar: 20%, in the quieter colour -->
+            <text class="label en" x="336.3" y="81">20%</text> <!-- value (English) -->
+            <text class="label es" x="336.3" y="81">20 %</text> <!-- value (Spanish) -->
+            </svg> <!-- end chart -->
+            <figcaption><span class="en">Share who report unwanted loneliness in Spain. Source: Barómetro de la soledad no deseada en España, 2024, which also puts its yearly cost at €14,141 million.</span><span class="es">Porcentaje que declara soledad no deseada en España. Fuente: Barómetro de la soledad no deseada en España, 2024, que además estima su coste en 14.141 M€ al año.</span></figcaption> <!-- caption with source -->
+          </figure> <!-- end chart frame -->
+          <p class="en">Two findings point at what helps: about 120 minutes a week in nature is associated with better health and wellbeing (White et al., 2019), and on days when people visit more varied places they report more positive emotions, in a study that tracked them by GPS, the same kind of data Komyut uses (Heller et al., 2020).</p><p class="es">Dos resultados apuntan a lo que ayuda: unos 120 minutos a la semana en la naturaleza se asocian a mejor salud y bienestar (White et al., 2019), y los días en que la gente visita lugares más variados declara más emociones positivas, según un estudio que la siguió por GPS, el mismo tipo de datos que usa Komyut (Heller et al., 2020).</p> <!-- paragraph -->
+          <p class="en">The core assumption, “I feel my life in the city comes down to three places”, is still a hypothesis. It has to be tested with a survey before any of the market figures below can be trusted.</p><p class="es">El supuesto central, «siento que mi vida en la ciudad se reduce a tres sitios», sigue siendo una hipótesis. Hay que contrastarlo con una encuesta antes de fiarse de cualquiera de las cifras de mercado de más abajo.</p> <!-- paragraph: the untested assumption -->
+        </section> <!-- end The problem -->
+
+        <section id="product"> <!-- section: The product -->
+          <h2><span class="en">The product</span><span class="es">El producto</span></h2> <!-- section heading -->
+          <p class="en">Komyut logs the places you visit automatically, works out on the phone how much of your week was routine and how much was new, and suggests parks, libraries, free activities and local shops nearby. Its features come in four layers, from essential to optional.</p><p class="es">Komyut registra automáticamente los lugares que visitas, calcula en el móvil cuánto de tu semana fue rutina y cuánto fue nuevo, y te sugiere parques, bibliotecas, actividades gratuitas y comercios cercanos. Sus funciones se organizan en cuatro capas, de lo esencial a lo opcional.</p> <!-- paragraph -->
+          <ol class="layers"> <!-- feature layers, from essential to optional -->
+            <li><strong><span class="en">Know yourself</span><span class="es">Conocerte</span></strong><span class="layer-text"><span class="en">Places logged automatically, minutes in nature, routine versus discovery, heat map</span><span class="es">Registro automático de lugares, minutos en la naturaleza, rutina frente a descubrimiento, mapa de calor</span></span><span class="layer-tier"><span class="en">Free</span><span class="es">Gratis</span></span></li> <!-- layer 1 -->
+            <li><strong><span class="en">Discover</span><span class="es">Descubrir</span></strong><span class="layer-text"><span class="en">Weekly ideas: parks, libraries, free activities, local shops</span><span class="es">Ideas semanales: parques, bibliotecas, actividades gratuitas, comercios locales</span></span><span class="layer-tier"><span class="en">Free</span><span class="es">Gratis</span></span></li> <!-- layer 2 -->
+            <li><strong><span class="en">Go deeper</span><span class="es">Profundizar</span></strong><span class="layer-text"><span class="en">Full history, time in shared spaces, variety index, optional mood log</span><span class="es">Historial completo, tiempo en espacios compartidos, índice de variedad, ánimo opcional</span></span><span class="layer-tier"><span class="en">Full</span><span class="es">Completa</span></span></li> <!-- layer 3 -->
+            <li><strong><span class="en">Share</span><span class="es">Compartir</span></strong><span class="layer-text"><span class="en">Your year in Komyut and shareable cards, without your location</span><span class="es">Tu año en Komyut y tarjetas para compartir, sin tu ubicación</span></span><span class="layer-tier"><span class="en">Full</span><span class="es">Completa</span></span></li> <!-- layer 4 -->
+          </ol> <!-- end layers -->
+          <h3><span class="en">What the user should feel</span><span class="es">Lo que el usuario debe sentir</span></h3> <!-- sub-heading: intangibles -->
+          <p class="en">Belonging to the city rather than just crossing it; calm rather than guilt, so no streaks and no nagging notifications; statistics that compare you only with yourself; and a clear deal, one payment with no renewals. The tone is about discovery, never about lack: the app never mentions loneliness, because nobody should feel it's an app “for lonely people”.</p><p class="es">Pertenecer a la ciudad, no solo cruzarla; calma en lugar de culpa, así que nada de rachas ni avisos que castigan; estadísticas que solo te comparan contigo mismo; y un trato claro, un solo pago sin renovaciones. El tono es de descubrimiento, nunca de carencia: la app no habla de soledad, porque nadie debe sentir que es una app «para gente sola».</p> <!-- paragraph -->
+          <h3><span class="en">Privacy as the product, not a feature</span><span class="es">La privacidad como producto, no como función</span></h3> <!-- sub-heading: privacy -->
+          <ul> <!-- privacy promises -->
+            <li><span class="en">No account: no email, no password.</span><span class="es">Sin cuenta: ni correo ni contraseña.</span></li> <!-- promise 1 -->
+            <li><span class="en">Everything is calculated on the phone; no server processes your location, and the app works offline.</span><span class="es">Todo se calcula en el móvil; ningún servidor procesa tu ubicación y la app funciona sin conexión.</span></li> <!-- promise 2 -->
+            <li><span class="en">Open logging code, so anyone can check what is stored, and a “Data not collected” label on the store listing.</span><span class="es">Código de registro abierto, para comprobar qué se guarda, y la etiqueta «Datos no recopilados» en la tienda.</span></li> <!-- promise 3 -->
+            <li><span class="en">Export is always free: your data stays yours if you leave.</span><span class="es">La exportación es siempre gratuita: tus datos siguen siendo tuyos si te vas.</span></li> <!-- promise 4 -->
+          </ul> <!-- end promises -->
+          <p class="en">The promise is credible only because of the business model: Komyut charges once and has no use for your location, so it has no reason to sell it.</p><p class="es">La promesa solo es creíble por el modelo de negocio: Komyut cobra una vez y no necesita tu ubicación, así que no tiene motivo para venderla.</p> <!-- paragraph -->
+        </section> <!-- end The product -->
+
+        <section id="strategy"> <!-- section: first pitch -->
+          <h2><span class="en">Pitch 1: strategy for a new digital product</span><span class="es">Presentación 1: estrategia de un nuevo producto digital</span></h2> <!-- section heading -->
+          <p class="en">The first assignment was to define the role, product, segment, positioning and business model, presented as Komyut's manufacturer, with Google Play and the App Store as distributors. Our line: <b>“Komyut doesn't want you on your phone. It wants you in your city.”</b></p><p class="es">El primer encargo fue definir rol, producto, segmento, posicionamiento y modelo de negocio, presentándonos como fabricante de Komyut, con Google Play y App Store como distribuidores. Nuestra frase: <b>«Komyut no te quiere en el móvil. Te quiere en tu ciudad.»</b></p> <!-- paragraph -->
+          <h3><span class="en">Segment and market size</span><span class="es">Segmento y tamaño de mercado</span></h3> <!-- sub-heading -->
+          <p class="en">Geographic: Madrid and its metropolitan area first. Demographic: 18–30, especially people who moved to study or work. Behavioural: a two- or three-place routine and a lot of screen time. Psychographic: wants to live the city, tired of subscriptions, careful with privacy.</p><p class="es">Geográfico: Madrid y su área metropolitana primero. Demográfico: 18 a 30 años, sobre todo quienes llegaron para estudiar o trabajar. Conductual: una rutina de dos o tres sitios y mucho tiempo de pantalla. Psicográfico: ganas de vivir la ciudad, cansancio de las suscripciones y cautela con la privacidad.</p> <!-- paragraph: four segmentation criteria -->
+          <figure class="figure glass"> <!-- chart frame -->
+            <svg class="chart mini" viewBox="0 0 520 196" role="img" data-aria-en="Market size: 591,671 residents aged 18 to 30 in Madrid, about 99% with a phone, and an assumed 150,000 to 325,000 who would recognise the problem" data-aria-es="Tamaño de mercado: 591.671 jóvenes de 18 a 30 años en Madrid, en torno al 99 % con móvil, y entre 150.000 y 325.000 que se reconocerían en el problema, según un supuesto"> <!-- chart; its spoken name switches with the language -->
+            <text class="axis en" x="185" y="35" text-anchor="end">Aged 18–30 in Madrid</text> <!-- row label (English) -->
+            <text class="axis es" x="185" y="35" text-anchor="end">18–30 años en Madrid</text> <!-- row label (Spanish) -->
+            <rect class="bar" x="195" y="14" width="300" height="32" rx="4"/> <!-- bar: 591,671, the full width -->
+            <text class="label en" x="485" y="35" text-anchor="end" style="fill:var(--paper)">591,671</text> <!-- value inside the bar (English) -->
+            <text class="label es" x="485" y="35" text-anchor="end" style="fill:var(--paper)">591.671</text> <!-- value inside the bar (Spanish) -->
+            <text class="axis en" x="185" y="91" text-anchor="end">With a mobile phone</text> <!-- row label (English) -->
+            <text class="axis es" x="185" y="91" text-anchor="end">Con teléfono móvil</text> <!-- row label (Spanish) -->
+            <rect class="bar" x="195" y="70" width="297" height="32" rx="4"/> <!-- bar: about 99% of the first -->
+            <text class="label en" x="482" y="91" text-anchor="end" style="fill:var(--paper)">≈ 99%</text> <!-- value inside the bar (English) -->
+            <text class="label es" x="482" y="91" text-anchor="end" style="fill:var(--paper)">≈ 99 %</text> <!-- value inside the bar (Spanish) -->
+            <text class="axis en" x="185" y="147" text-anchor="end">See themselves in it</text> <!-- row label (English) -->
+            <text class="axis es" x="185" y="147" text-anchor="end">Se reconocen en ello</text> <!-- row label (Spanish) -->
+            <rect class="bar" x="195" y="126" width="75" height="32" rx="4"/> <!-- solid part: the low end, 25% -->
+            <rect class="bar soft" x="270" y="126" width="90" height="32" rx="4"/> <!-- pale part: up to the high end, 55%; pale because it is assumed -->
+            <text class="label en" x="368" y="147">150,000–325,000</text> <!-- value (English) -->
+            <text class="label es" x="368" y="147">150.000–325.000</text> <!-- value (Spanish) -->
+            <text class="axis en" x="0" y="184">Pale = assumed (25–55%), not yet surveyed</text> <!-- legend (English) -->
+            <text class="axis es" x="0" y="184">Claro = supuesto (25–55 %), sin encuestar aún</text> <!-- legend (Spanish) -->
+            </svg> <!-- end chart -->
+            <figcaption><span class="en">Sources: Madrid municipal register, 1 October 2026; INE 2025 (99.7% of households have a phone). The last bar is not data: it is the range we assumed, drawn paler so it isn't read as a measurement.</span><span class="es">Fuentes: Padrón municipal de Madrid, 1 de octubre de 2026; INE 2025 (99,7 % de hogares con teléfono). La última barra no es un dato: es el rango que supusimos, dibujado más claro para que no se lea como una medición.</span></figcaption> <!-- caption with sources -->
+          </figure> <!-- end chart frame -->
+          <h3><span class="en">Positioning and competition</span><span class="es">Posicionamiento y competencia</span></h3> <!-- sub-heading -->
+          <p class="en">No app offers the same combination, so we mapped competitors on two axes: whether an app guides you or only records data, and whether it lives off your attention (ads, data, subscriptions) or charges once.</p><p class="es">Ninguna app ofrece la misma combinación, así que situamos a los competidores en dos ejes: si la app te orienta o solo registra datos, y si vive de tu atención (anuncios, datos, suscripción) o cobra una vez.</p> <!-- paragraph -->
+          <div class="tbl-wrap"> <!-- scrolls sideways on narrow screens -->
+          <table class="tbl tbl-text"> <!-- competitors table -->
+            <thead><tr><th><span class="en">Competitor</span><span class="es">Competidor</span></th><th><span class="en">Role</span><span class="es">Papel</span></th><th><span class="en">Where Komyut differs</span><span class="es">En qué se diferencia Komyut</span></th></tr></thead> <!-- column headings -->
+            <tbody> <!-- rows -->
+              <tr><td>Swarm (Foursquare)</td><td><span class="en">Closest rival</span><span class="es">Rival más cercano</span></td><td><span class="en">Swarm logs places with manual check-ins and is funded by location data; Komyut logs automatically, on the phone, aiming at wellbeing.</span><span class="es">Swarm registra lugares con check-ins manuales y se financia con datos de ubicación; Komyut registra automáticamente, en el móvil y con el bienestar como objetivo.</span></td></tr> <!-- row -->
+              <tr><td>Google Maps</td><td><span class="en">Biggest threat</span><span class="es">Mayor amenaza</span></td><td><span class="en">It already keeps location history on the phone and could copy the features. The defence isn't a feature but what its ad model can't allow: one payment and no behavioural ads.</span><span class="es">Ya guarda el historial en el móvil y podría copiar las funciones. La defensa no es una función, sino lo que su modelo publicitario no permite: un solo pago y sin publicidad conductual.</span></td></tr> <!-- row -->
+              <tr><td>Instagram, TikTok, Headspace, Calm, Strava</td><td><span class="en">Indirect</span><span class="es">Indirectos</span></td><td><span class="en">Social apps show where everyone goes; Komyut shows where you haven't been. Wellness apps charge a subscription.</span><span class="es">Las redes enseñan a dónde va todo el mundo; Komyut, dónde no has estado tú. Las apps de bienestar cobran suscripción.</span></td></tr> <!-- row -->
+            </tbody> <!-- end rows -->
+          </table> <!-- end table -->
+          </div> <!-- end scroll wrapper -->
+          <h3><span class="en">Business model</span><span class="es">Modelo de negocio</span></h3> <!-- sub-heading -->
+          <div class="callout glass"> <!-- key numbers box -->
+            <p><span class="en">Two revenue streams that don't depend on user data</span><span class="es">Dos ingresos que no dependen de los datos del usuario</span></p> <!-- label -->
+            <dl class="keys"> <!-- the numbers -->
+              <div><dt><span class="en">Full version, one-time</span><span class="es">Versión completa, pago único</span></dt><dd><span class="en">€9.99</span><span class="es">9,99 €</span></dd></div> <!-- price -->
+              <div><dt><span class="en">Student price</span><span class="es">Precio estudiante</span></dt><dd><span class="en">€4.99</span><span class="es">4,99 €</span></dd></div> <!-- student price -->
+              <div><dt><span class="en">Free trial</span><span class="es">Prueba gratuita</span></dt><dd><span class="en">14 days</span><span class="es">14 días</span></dd></div> <!-- trial length -->
+              <div><dt><span class="en">Sponsored suggestions, max.</span><span class="es">Sugerencias patrocinadas, máx.</span></dt><dd><span class="en">1 in 4</span><span class="es">1 de cada 4</span></dd></div> <!-- cap on sponsored ideas -->
+            </dl> <!-- end numbers -->
+          </div> <!-- end key numbers -->
+          <p class="en">Local businesses pay a flat fee to be in the neighbourhood catalogue, not for ranking or data, and get it back if the first fee brings no customers. The phone matches the catalogue against your places without sending anything; sponsored ideas are always labelled and can be switched off in the full version. The argument for one-time pricing: a subscription app needs your attention to keep charging you, while Komyut, paid once, does better when you spend less time on the screen.</p><p class="es">Los comercios del barrio pagan una cuota fija por estar en el catálogo, no por subir en el ranking ni por datos, y se les devuelve si la primera cuota no les trae clientes. El móvil cruza el catálogo con tus lugares sin enviar nada; las ideas patrocinadas van siempre etiquetadas y la versión completa permite desactivarlas. El argumento del pago único: una app por suscripción necesita tu atención para seguir cobrando, mientras que Komyut, pagada una vez, gana cuando pasas menos tiempo en la pantalla.</p> <!-- paragraph -->
+          <p class="en">On impact, the pitch linked Komyut to SDGs 3, 10 and 11, and to walking and public transport: transport is 34.2% of Spain's gross emissions (MITECO, 2025). It states plainly that Komyut doesn't promise to cure loneliness; it offers a tool to break a routine.</p><p class="es">En impacto, la presentación vinculó Komyut a los ODS 3, 10 y 11, y a moverse a pie y en transporte público: el transporte supone el 34,2 % de las emisiones brutas de España (MITECO, 2025). Dice claramente que Komyut no promete curar la soledad; ofrece una herramienta para salir de la rutina.</p> <!-- paragraph -->
+        </section> <!-- end first pitch -->
+
+        <section id="campaign"> <!-- section: second pitch -->
+          <h2><span class="en">Pitch 2: communicating the product</span><span class="es">Presentación 2: comunicación del producto al cliente</span></h2> <!-- section heading -->
+          <p class="en">The second assignment was the campaign: buyer personas, the client brief, the planner's strategy and a storyboard. We built it on the user's biggest doubt, turning on location, and made it the reason to choose Komyut.</p><p class="es">El segundo encargo fue la campaña: buyer personas, el briefing del cliente, la estrategia del planner y un storyboard. La construimos sobre la mayor duda del usuario, activar la ubicación, y la convertimos en la razón para elegir Komyut.</p> <!-- paragraph -->
+          <div class="callout glass"> <!-- insight box -->
+            <p><span class="en">Insight</span><span class="es">Insight</span></p> <!-- label -->
+            <p><span class="en">“My phone knows more about my life in the city than I do.”</span><span class="es">«Mi móvil sabe más de mi vida en la ciudad que yo.»</span></p> <!-- the insight -->
+          </div> <!-- end insight -->
+          <h3><span class="en">Two buyer personas</span><span class="es">Dos buyer personas</span></h3> <!-- sub-heading -->
+          <div class="tbl-wrap"> <!-- scrolls sideways on narrow screens -->
+          <table class="tbl tbl-text"> <!-- personas table -->
+            <thead><tr><th></th><th>Carlos, 24</th><th>Lucía, 22</th></tr></thead> <!-- column headings -->
+            <tbody> <!-- rows -->
+              <tr><td><span class="en">Who</span><span class="es">Quién</span></td><td><span class="en">Junior data analyst from Valladolid, hybrid work, shared flat in Chamberí, €1,250 a month</span><span class="es">Analista junior de datos de Valladolid, trabajo híbrido, piso compartido en Chamberí, 1.250 € al mes</span></td><td><span class="en">Second-year UCM student from Murcia, student flat in Moncloa, €350 a month</span><span class="es">Estudiante de 2.º en la UCM, de Murcia, piso de estudiantes en Moncloa, 350 € al mes</span></td></tr> <!-- row -->
+              <tr><td><span class="en">Held back by</span><span class="es">Le frena</span></td><td><span class="en">Tiredness, scrolling, few connections in the city</span><span class="es">El cansancio, el scroll, pocas conexiones en la ciudad</span></td><td><span class="en">Money, timetables, evenings on TikTok</span><span class="es">El dinero, los horarios, las tardes en TikTok</span></td></tr> <!-- row -->
+              <tr><td><span class="en">Objections</span><span class="es">Objeciones</span></td><td><span class="en">No more subscriptions; no guilt-trip notifications; battery drain</span><span class="es">Otra suscripción no; nada de avisos que culpabilicen; la batería</span></td><td><span class="en">Can't afford a monthly fee; won't turn on location just to get ads</span><span class="es">No puede pagar una cuota; no activará la ubicación para recibir publicidad</span></td></tr> <!-- row -->
+              <tr><td><span class="en">Buys because</span><span class="es">Compra porque</span></td><td><span class="en">Free trial, one payment, location stays on the phone</span><span class="es">Prueba gratis, un solo pago, la ubicación no sale del móvil</span></td><td><span class="en">A useful free version, €4.99 student price, her year in Komyut to share</span><span class="es">Una versión gratuita útil, 4,99 € para estudiantes, su Komyut del año para compartir</span></td></tr> <!-- row -->
+            </tbody> <!-- end rows -->
+          </table> <!-- end table -->
+          </div> <!-- end scroll wrapper -->
+          <p class="tbl-note"><span class="en">Both personas are illustrative profiles built from the segment, not survey respondents.</span><span class="es">Ambos perfiles son ilustrativos, construidos a partir del segmento, no encuestados reales.</span></p> <!-- note under the table -->
+          <p class="en">We also wrote down who the campaign is <i>not</i> for: weekend tourists, people looking for nightlife, dates or discounts, athletes tracking performance, under-18s, anyone wanting to locate family or a partner, and people who prefer free apps paid for with their data.</p><p class="es">También dejamos escrito a quién <i>no</i> se dirige: turistas de fin de semana, quien busca fiesta, citas o descuentos, deportistas que miden su rendimiento, menores de 18 años, quien quiere localizar a su familia o pareja y quien prefiere apps gratis pagadas con sus datos.</p> <!-- paragraph: exclusions -->
+          <h3><span class="en">Brief and strategy</span><span class="es">Briefing y estrategia</span></h3> <!-- sub-heading -->
+          <ul> <!-- key brief points -->
+            <li><span class="en"><b>Objective:</b> downloads of the free version, with people turning on location without fear.</span><span class="es"><b>Objetivo:</b> descargas de la versión gratuita, activando la ubicación sin miedo.</span></li> <!-- objective -->
+            <li><span class="en"><b>Single proposition:</b> “Your location doesn't leave your phone.”</span><span class="es"><b>Proposición única:</b> «Tu ubicación no sale de tu móvil».</span></li> <!-- unique selling proposition -->
+            <li><span class="en"><b>Tone:</b> close, never guilt. Must include the logo, “no account” and “one-time payment”.</span><span class="es"><b>Tono:</b> cercano, nunca de culpa. Obligatorios: logo, «sin cuenta» y «pago único».</span></li> <!-- tone and mandatories -->
+            <li><span class="en"><b>Timing:</b> September, back to university.</span><span class="es"><b>Calendario:</b> septiembre, vuelta a clase.</span></li> <!-- timing -->
+            <li><span class="en"><b>Creative line:</b> demonstration and comparison with emotion, plus a play on words with Janet Jackson's “Control”, the song the spot is cut to. Style reference: Apple's privacy ads, one idea, short lines, no jargon.</span><span class="es"><b>Línea creativa:</b> demostración y comparación con emoción, y un juego de palabras con «Control» de Janet Jackson, la canción sobre la que se monta el spot. Referencia de estilo: los anuncios de privacidad de Apple, una sola idea, frases cortas y sin tecnicismos.</span></li> <!-- creative line -->
+          </ul> <!-- end brief points -->
+          <h3><span class="en">The concept: “Tus sitios, tu control”</span><span class="es">El concepto: «Tus sitios, tu control»</span></h3> <!-- sub-heading -->
+          <p class="en">“Your places, your control.” Every place you visit leaves a trail that others use. In Komyut that trail stays on your phone and turns into ideas for discovering Madrid. The spot runs 45 seconds in 4:3 for YouTube, with a 15-second 9:16 cut for TikTok and Reels.</p><p class="es">Cada sitio que visitas deja un rastro, y otros lo usan. En Komyut, ese rastro se queda en tu móvil y se convierte en ideas para descubrir Madrid. El spot dura 45 s en horizontal (4:3) para YouTube, con un corte de 15 s en vertical (9:16) para TikTok y Reels.</p> <!-- paragraph -->
+          <div class="tbl-wrap"> <!-- scrolls sideways on narrow screens -->
+          <table class="tbl tbl-text"> <!-- storyboard table -->
+            <thead><tr><th><span class="en">Scene</span><span class="es">Escena</span></th><th><span class="en">Time</span><span class="es">Tiempo</span></th><th><span class="en">What happens</span><span class="es">Qué pasa</span></th></tr></thead> <!-- column headings -->
+            <tbody> <!-- rows -->
+              <tr><td>1</td><td>0–4 s</td><td><span class="en">On black, word by word: “Your phone knows where you are.”</span><span class="es">Sobre negro, palabra a palabra: «Tu móvil sabe dónde estás».</span></td></tr> <!-- scene 1 -->
+              <tr><td>2</td><td>4–12 s</td><td><span class="en">Shots of Madrid, one label per place and time.</span><span class="es">Planos de Madrid, una etiqueta por sitio y hora.</span></td></tr> <!-- scene 2 -->
+              <tr><td>3</td><td>12–20 s</td><td><span class="en">Dozens of labels pile up and fall: “Whose is all this? It should be yours.”</span><span class="es">Decenas de etiquetas se acumulan y caen: «¿Y de quién es todo esto? Debería ser tuyo, claro».</span></td></tr> <!-- scene 3 -->
+              <tr><td>4</td><td>20–24 s</td><td><span class="en">Lucía opens Komyut.</span><span class="es">Lucía abre Komyut.</span></td></tr> <!-- scene 4 -->
+              <tr><td>5</td><td>24–30 s</td><td><span class="en">Her places return to the phone: “Calculated on your phone. No account.”</span><span class="es">Sus sitios vuelven al móvil: «Se calcula en tu móvil. Sin cuenta».</span></td></tr> <!-- scene 5 -->
+              <tr><td>6</td><td>30–34 s</td><td><span class="en">An idea nearby: Parque del Oeste, saved for today.</span><span class="es">Una idea cerca: Parque del Oeste, guardada para hoy.</span></td></tr> <!-- scene 6 -->
+              <tr><td>7</td><td>34–38 s</td><td><span class="en">The claim, on black.</span><span class="es">El claim, sobre negro.</span></td></tr> <!-- scene 7 -->
+              <tr><td>8</td><td>38–45 s</td><td><span class="en">Logo and small print.</span><span class="es">Logo y letra pequeña.</span></td></tr> <!-- scene 8 -->
+            </tbody> <!-- end rows -->
+          </table> <!-- end table -->
+          </div> <!-- end scroll wrapper -->
+          <h3><span class="en">Media and measurement</span><span class="es">Medios y medición</span></h3> <!-- sub-heading -->
+          <p class="en">15-second vertical cuts on TikTok and Reels aimed at young people in Madrid, the full spot as a skippable YouTube ad, QR codes with the student price during university welcome week, and urban creators showing their own Madrid places. Success is measured outside the app: store page views and clicks, free downloads, purchases after the 14-day trial, and recall of the claim in a before-and-after survey. Nothing is measured inside Komyut, because it collects no usage data.</p><p class="es">Cortes verticales de 15 s en TikTok y Reels dirigidos a jóvenes en Madrid, el spot completo como anuncio saltable en YouTube, códigos QR con el precio de estudiante en la semana de bienvenida de las universidades y creadores urbanos enseñando sus propios sitios de Madrid. El éxito se mide fuera de la app: visitas y clics en las tiendas, descargas de la versión gratuita, compras tras los 14 días de prueba y recuerdo del claim en una encuesta antes y después. Dentro de Komyut no se mide nada, porque no recoge datos de uso.</p> <!-- paragraph -->
+        </section> <!-- end second pitch -->
+
+        <section id="spot"> <!-- section: the video -->
+          <h2><span class="en">The spot's motion graphics</span><span class="es">Los motion graphics del spot</span></h2> <!-- section heading -->
+          <p class="en">These are the animated layers for the spot, built from the prototype's screens and a real OpenStreetMap map of Madrid. Every label, word and pin is timed to land on the snare of “Control” at 120 BPM. In the final edit they sit on top of footage of Madrid.</p><p class="es">Son las capas animadas del spot, hechas con las pantallas del prototipo y un mapa real de Madrid de OpenStreetMap. Cada etiqueta, palabra y pin está sincronizado para caer en la caja de «Control» a 120 BPM. En el montaje final van encima de planos de Madrid.</p> <!-- paragraph -->
+          <div class="video-pair"> <!-- horizontal and vertical videos side by side -->
+            <figure class="figure glass"> <!-- frame for the horizontal video -->
+              <video src="../assets/video/komyut-motion.mp4" poster="../assets/video/komyut-motion-poster.jpg" width="960" height="720" controls muted loop playsinline preload="none"></video> <!-- 43-second horizontal preview, no sound -->
+              <figcaption><span class="en">All layers back to back, 4:3, no sound.</span><span class="es">Todas las capas seguidas, 4:3, sin sonido.</span></figcaption> <!-- caption -->
+            </figure> <!-- end horizontal -->
+            <figure class="figure glass"> <!-- frame for the vertical video -->
+              <video src="../assets/video/komyut-vertical.mp4" poster="../assets/video/komyut-vertical-poster.jpg" width="540" height="960" controls muted loop playsinline preload="none"></video> <!-- 15-second vertical cut, no sound -->
+              <figcaption><span class="en">15-second 9:16 cut.</span><span class="es">Corte de 15 s en 9:16.</span></figcaption> <!-- caption -->
+            </figure> <!-- end vertical -->
+          </div> <!-- end video pair -->
+        </section> <!-- end the video -->
+
+        <section id="method"> <!-- section: how I worked -->
+          <h2><span class="en">How I worked</span><span class="es">Cómo trabajé</span></h2> <!-- section heading -->
+          <p class="en">AI tools did the repetitive parts: building the Android and iOS prototype from the Figma designs with Claude Code and MCP, and rendering the motion graphics from code instead of keyframing them by hand. The decisions they can't make are in the decks, and those I checked myself:</p><p class="es">Las herramientas de IA hicieron la parte repetitiva: construir el prototipo para Android e iOS a partir de los diseños de Figma con Claude Code y MCP, y generar los motion graphics con código en lugar de animarlos a mano. Las decisiones que no pueden tomar están en las presentaciones, y esas las revisé yo:</p> <!-- paragraph -->
+          <ul> <!-- checks -->
+            <li><span class="en">Every figure has a named source; anything without one is labelled as an assumption, such as the 25–55% range or the “three places” hypothesis.</span><span class="es">Cada cifra tiene una fuente; lo que no la tiene va marcado como supuesto, como el rango del 25–55 % o la hipótesis de los «tres sitios».</span></li> <!-- check 1 -->
+            <li><span class="en">Personas are marked as illustrative, so nobody mistakes them for research.</span><span class="es">Los perfiles van marcados como ilustrativos, para que nadie los confunda con una investigación.</span></li> <!-- check 2 -->
+            <li><span class="en">Claims stay inside what the product can deliver: no promise to cure loneliness, and a measurement plan that doesn't break the privacy promise.</span><span class="es">Las afirmaciones no van más allá de lo que el producto puede cumplir: sin prometer curar la soledad y con un plan de medición que no rompe la promesa de privacidad.</span></li> <!-- check 3 -->
+            <li><span class="en">Prices, trial length and the sponsored cap are the same across both decks and the spot's small print.</span><span class="es">Precios, días de prueba y el límite de patrocinios coinciden en las dos presentaciones y en la letra pequeña del spot.</span></li> <!-- check 4 -->
+          </ul> <!-- end checks -->
+        </section> <!-- end how I worked -->
+
+        <section id="next-steps"> <!-- section: next steps -->
+          <h2><span class="en">Next steps</span><span class="es">Próximos pasos</span></h2> <!-- section heading -->
+          <ol class="progress"> <!-- checklist of steps -->
+            <li class="done"><span class="en">Product strategy, pricing and positioning (pitch 1)</span><span class="es">Estrategia, precio y posicionamiento (presentación 1)</span></li> <!-- done -->
+            <li class="done"><span class="en">Prototype screens in Figma</span><span class="es">Pantallas del prototipo en Figma</span></li> <!-- done -->
+            <li class="done"><span class="en">Campaign, storyboard and motion graphics (pitch 2)</span><span class="es">Campaña, storyboard y motion graphics (presentación 2)</span></li> <!-- done -->
+            <li><span class="en">Survey to test the “three places” hypothesis and narrow the 25–55% range</span><span class="es">Encuesta para contrastar la hipótesis de los «tres sitios» y acotar el rango del 25–55 %</span></li> <!-- to do -->
+            <li><span class="en">Finish the native Android and iOS builds, then a web demo with simulated data that anyone can open from a link</span><span class="es">Terminar la app nativa para Android e iOS y después una demo web con datos simulados que se pueda abrir desde un enlace</span></li> <!-- to do -->
+          </ol> <!-- end checklist -->
+        </section> <!-- end next steps -->
+      </article> <!-- end write-up -->
+    </div> <!-- end contents plus write-up -->
 
     <section class="next"> <!-- link to the next project -->
       <p><span class="en">Next project</span><span class="es">Siguiente proyecto</span></p> <!-- small label -->
@@ -86,6 +294,7 @@
     </section> <!-- end next project -->
   </div> <!-- end centred column -->
 </main> <!-- end main content -->
+
 
 <footer> <!-- page footer -->
   <div class="wrap foot"> <!-- clover, small print and icons in a row -->
@@ -105,8 +314,8 @@
       <p><span class="en">Roughly one clover in 5,000 grows a fourth leaf.</span><span class="es">Aproximadamente uno de cada 5.000 tréboles tiene una cuarta hoja.</span></p> <!-- small personal note; keep it the same as on the front page -->
     </div> <!-- end footer text -->
     <div class="foot-social"> <!-- small icons on the right -->
-      <a class="social social-sm social-linkedin" href="https://www.linkedin.com/in/YOUR-PROFILE" aria-label="LinkedIn" data-tip="LinkedIn"></a> <!-- LinkedIn; replace YOUR-PROFILE -->
-      <a class="social social-sm social-github" href="https://github.com/YOUR-USERNAME" aria-label="GitHub" data-tip="GitHub"></a> <!-- GitHub; replace YOUR-USERNAME -->
+      <a class="social social-sm social-linkedin" href="https://www.linkedin.com/in/benebagoyo" aria-label="LinkedIn" data-tip="LinkedIn"></a> <!-- LinkedIn profile -->
+      <a class="social social-sm social-github" href="https://github.com/benebagoyo/benebagoyo.github.io" aria-label="GitHub" data-tip="GitHub"></a> <!-- GitHub repository of this site -->
     </div> <!-- end icons -->
   </div> <!-- end footer column -->
 </footer> <!-- end footer -->
