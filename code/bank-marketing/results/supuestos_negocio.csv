@@ -1,0 +1,4 @@
+parametro,valor,estado,descripcion
+coste_por_llamada_eur,5,supuesto — verificar,Coste operativo medio de un contacto telefónico
+margen_por_suscripcion_eur,100,supuesto — verificar,Valor/margen esperado de un depósito a plazo contratado
+base_clientes_campana,45211,dato (tamaño del dataset),Clientes sobre los que se escala el escenario

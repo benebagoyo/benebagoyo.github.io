@@ -1,0 +1,7 @@
+numpy==2.5.3          # cálculo numérico
+pandas==3.0.5         # tablas de datos
+scipy==1.18.1         # contrastes estadísticos
+matplotlib==3.11.2    # gráficos
+scikit-learn==1.9.1   # partición y métricas
+statsmodels==0.15.0   # regresión logística
+jupyter               # ejecución del cuaderno

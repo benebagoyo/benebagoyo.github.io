@@ -1,0 +1,431 @@
+{
+  "proyecto": "Bank Marketing — regresión logística (y = contrata depósito a plazo)",
+  "datos": {
+    "n_total": 45211,
+    "n_train": 31649,
+    "n_test": 13562,
+    "tasa_yes_total": 0.1169848,
+    "tasa_yes_train": 0.11700212,
+    "tasa_yes_test": 0.1169444,
+    "duration_eliminada": true
+  },
+  "eda_top_asociaciones_categoricas": [
+    {
+      "variable": "poutcome",
+      "chi2": 4391.50658877,
+      "gl": 3,
+      "p_valor": 0,
+      "cramer_v": 0.31166262
+    },
+    {
+      "variable": "month",
+      "chi2": 3061.83893845,
+      "gl": 11,
+      "p_valor": 0,
+      "cramer_v": 0.26023704
+    },
+    {
+      "variable": "contact",
+      "chi2": 1035.71422536,
+      "gl": 2,
+      "p_valor": 1.25173833e-225,
+      "cramer_v": 0.1513554
+    },
+    {
+      "variable": "housing",
+      "chi2": 875.69371811,
+      "gl": 1,
+      "p_valor": 1.88709865e-192,
+      "cramer_v": 0.1391727
+    },
+    {
+      "variable": "job",
+      "chi2": 836.10548775,
+      "gl": 11,
+      "p_valor": 3.33712194e-172,
+      "cramer_v": 0.13599047
+    }
+  ],
+  "eda_numericas": [
+    {
+      "variable": "age",
+      "media_yes": 41.67006996,
+      "media_no": 40.83898602,
+      "welch_p": 0.00001597,
+      "mann_whitney_p": 0.06281791,
+      "cohen_d": 0.06953848,
+      "rank_biserial": -0.01571053
+    },
+    {
+      "variable": "balance",
+      "media_yes": 1804.26791454,
+      "media_no": 1303.71496919,
+      "welch_p": 4.38373278e-23,
+      "mann_whitney_p": 6.59384581e-101,
+      "cohen_d": 0.15409446,
+      "rank_biserial": 0.18012298
+    },
+    {
+      "variable": "day",
+      "media_yes": 15.15825298,
+      "media_no": 15.89228997,
+      "welch_p": 3.44095619e-09,
+      "mann_whitney_p": 3.32607863e-10,
+      "cohen_d": -0.08739639,
+      "rank_biserial": -0.05303987
+    },
+    {
+      "variable": "campaign",
+      "media_yes": 2.14104746,
+      "media_no": 2.84635038,
+      "welch_p": 3.72893958e-112,
+      "mann_whitney_p": 1.94849049e-71,
+      "cohen_d": -0.26643401,
+      "rank_biserial": -0.14466843
+    },
+    {
+      "variable": "pdays",
+      "media_yes": 68.70296843,
+      "media_no": 36.42137167,
+      "welch_p": 7.33443046e-78,
+      "mann_whitney_p": 2.48411765e-235,
+      "cohen_d": 0.29793034,
+      "rank_biserial": 0.18644807
+    },
+    {
+      "variable": "previous",
+      "media_yes": 1.17035356,
+      "media_no": 0.5021542,
+      "welch_p": 1.35577581e-71,
+      "mann_whitney_p": 3.49182426e-283,
+      "cohen_d": 0.27730874,
+      "rank_biserial": 0.20460681
+    }
+  ],
+  "confusion_educacion": {
+    "nota": "modelo_completo = GLM con TODAS las variables sin transformar, sin selección; no es el modelo final",
+    "coef_tertiary_modelo_A_solo_educacion": 0.61661799,
+    "coef_tertiary_modelo_completo_crudo": 0.25765642,
+    "cambio_relativo": -0.5821458,
+    "OR_modelo_A_solo_educacion": 1.85265174,
+    "OR_modelo_completo_crudo": 1.29389418,
+    "criterio_10pct_confusion": true,
+    "OR_modelo_final": 1.17939506,
+    "OR_modelo_final_ic95_perfil": [1.08200326, 1.28530429],
+    "p_valor_modelo_final": 0.00017212
+  },
+  "lasso": {
+    "lambda_min": 0.00019546,
+    "lambda_1se": 0.0046217,
+    "n_vars_min": 40,
+    "n_vars_1se": 27,
+    "vars_1se": ["edad2", "balance_w_k", "campaign_log", "previous_log", "job_blue.collar", "job_housemaid", "job_student", "job_unemployed", "marital_married", "marital_single", "education_tertiary", "housing_yes", "loan_yes", "contact_telephone", "contact_unknown", "month_aug", "month_dec", "month_jan", "month_jul", "month_jun", "month_mar", "month_may", "month_nov", "month_oct", "month_sep", "poutcome_other", "poutcome_success"],
+    "vars_excluidas_1se": ["age", "day", "pdays_log", "nunca_contactado", "job_entrepreneur", "job_management", "job_retired", "job_self.employed", "job_services", "job_technician", "job_unknown", "education_secondary", "education_unknown", "default_yes", "month_feb"],
+    "cv_auc_lambda_1se": 0.77096359
+  },
+  "stepwise_aic": {
+    "n_vars": 33,
+    "vars_excluidas": ["pdays_log", "job_management", "job_retired", "job_self.employed", "job_technician", "job_unknown", "marital_single", "education_unknown", "default_yes"]
+  },
+  "modelo_final": {
+    "especificacion": "GLM logit sin penalizar con las variables seleccionadas por LASSO (lambda.1se) + age por principio jerárquico si procede",
+    "k_parametros": 29,
+    "logLik": -9419.54472133,
+    "AIC": 18897.08944266,
+    "LR_vs_nulo": {
+      "chi2": 4005.73193171,
+      "gl": 28,
+      "p_valor": 0
+    },
+    "LR_vs_completo_transformado": {
+      "chi2": 44.77440366,
+      "gl": 14,
+      "p_valor": 0.00004438
+    },
+    "variables": ["age", "edad2", "balance_w_k", "campaign_log", "previous_log", "job_blue.collar", "job_housemaid", "job_student", "job_unemployed", "marital_married", "marital_single", "education_tertiary", "housing_yes", "loan_yes", "contact_telephone", "contact_unknown", "month_aug", "month_dec", "month_jan", "month_jul", "month_jun", "month_mar", "month_may", "month_nov", "month_oct", "month_sep", "poutcome_other", "poutcome_success"],
+    "mcfadden_r2": 0.17534529,
+    "nagelkerke_r2": 0.23123491,
+    "vif_max": {
+      "variable": "marital_single",
+      "vif": 3.16134094
+    },
+    "gvif_final": [
+      {
+        "variable": "previous_log",
+        "GVIF": 4.90741023,
+        "gl": 1,
+        "GVIF_ajustado": 2.21526753
+      },
+      {
+        "variable": "age",
+        "GVIF": 2.68434898,
+        "gl": 1,
+        "GVIF_ajustado": 1.6383983
+      },
+      {
+        "variable": "edad2",
+        "GVIF": 2.41559844,
+        "gl": 1,
+        "GVIF_ajustado": 1.55421956
+      },
+      {
+        "variable": "poutcome",
+        "GVIF": 5.24990204,
+        "gl": 3,
+        "GVIF_ajustado": 1.31833323
+      },
+      {
+        "variable": "housing",
+        "GVIF": 1.38964342,
+        "gl": 1,
+        "GVIF_ajustado": 1.17883138
+      },
+      {
+        "variable": "contact",
+        "GVIF": 1.90611499,
+        "gl": 2,
+        "GVIF_ajustado": 1.1749984
+      },
+      {
+        "variable": "education",
+        "GVIF": 2.31476469,
+        "gl": 3,
+        "GVIF_ajustado": 1.15014115
+      },
+      {
+        "variable": "marital",
+        "GVIF": 1.51244262,
+        "gl": 2,
+        "GVIF_ajustado": 1.10896982
+      },
+      {
+        "variable": "job",
+        "GVIF": 5.20626994,
+        "gl": 11,
+        "GVIF_ajustado": 1.07787747
+      },
+      {
+        "variable": "campaign_log",
+        "GVIF": 1.10219392,
+        "gl": 1,
+        "GVIF_ajustado": 1.04985424
+      },
+      {
+        "variable": "month",
+        "GVIF": 2.84792505,
+        "gl": 11,
+        "GVIF_ajustado": 1.04872202
+      },
+      {
+        "variable": "balance_w_k",
+        "GVIF": 1.06448768,
+        "gl": 1,
+        "GVIF_ajustado": 1.03174012
+      },
+      {
+        "variable": "loan",
+        "GVIF": 1.05867834,
+        "gl": 1,
+        "GVIF_ajustado": 1.02892096
+      }
+    ],
+    "top_odds_ratios_significativos": [
+      {
+        "variable": "poutcome_success",
+        "odds_ratio": 8.28620119,
+        "ic95": [7.033965, 9.777001],
+        "p_valor": 6.97777054e-140
+      },
+      {
+        "variable": "contact_unknown",
+        "odds_ratio": 0.2692792,
+        "ic95": [0.23229222, 0.31156032],
+        "p_valor": 9.94609704e-69
+      },
+      {
+        "variable": "month_mar",
+        "odds_ratio": 3.58483507,
+        "ic95": [2.7822577, 4.61955766],
+        "p_valor": 5.24638588e-23
+      },
+      {
+        "variable": "month_oct",
+        "odds_ratio": 2.59701322,
+        "ic95": [2.0959126, 3.21529982],
+        "p_valor": 2.22643033e-18
+      },
+      {
+        "variable": "month_jan",
+        "odds_ratio": 0.43328128,
+        "ic95": [0.34071901, 0.54580573],
+        "p_valor": 3.31481011e-12
+      },
+      {
+        "variable": "month_dec",
+        "odds_ratio": 2.17243793,
+        "ic95": [1.50070306, 3.13094659],
+        "p_valor": 0.00003456
+      },
+      {
+        "variable": "month_sep",
+        "odds_ratio": 2.1276688,
+        "ic95": [1.66865037, 2.70930601],
+        "p_valor": 1.001856e-09
+      },
+      {
+        "variable": "month_nov",
+        "odds_ratio": 0.52779113,
+        "ic95": [0.45089869, 0.61643372],
+        "p_valor": 1.11730214e-15
+      },
+      {
+        "variable": "month_aug",
+        "odds_ratio": 0.57868769,
+        "ic95": [0.50265038, 0.66583242],
+        "p_valor": 2.38655305e-14
+      },
+      {
+        "variable": "housing_yes",
+        "odds_ratio": 0.60792441,
+        "ic95": [0.55598428, 0.66456563],
+        "p_valor": 7.66531813e-28
+      }
+    ]
+  },
+  "calibracion_hosmer_lemeshow": {
+    "train": {
+      "chi2": 77.85375072,
+      "gl": 8,
+      "p_valor": 1.32052825e-13
+    },
+    "test": {
+      "chi2": 29.24354066,
+      "gl": 8,
+      "p_valor": 0.00028735
+    }
+  },
+  "rendimiento_test": {
+    "auc": 0.76370382,
+    "auc_ic95_delong": [0.75018895, 0.77721869],
+    "auc_train": 0.77526109,
+    "auc_train_ic95": [0.76647572, 0.78404646],
+    "umbral_youden_train": 0.12570883,
+    "umbral_0.5": {
+      "umbral": 0.5,
+      "TP": 305,
+      "FP": 209,
+      "TN": 11767,
+      "FN": 1281,
+      "sensibilidad": 0.19230769,
+      "especificidad": 0.98254843,
+      "VPP_precision": 0.59338521,
+      "VPN": 0.90182403,
+      "accuracy": 0.8901342,
+      "F1": 0.29047619,
+      "balanced_accuracy": 0.58742806,
+      "pct_predichos_yes": 0.03790001
+    },
+    "umbral_youden": {
+      "umbral": 0.12570883,
+      "TP": 953,
+      "FP": 2369,
+      "TN": 9607,
+      "FN": 633,
+      "sensibilidad": 0.60088272,
+      "especificidad": 0.80218771,
+      "VPP_precision": 0.28687538,
+      "VPN": 0.93818359,
+      "accuracy": 0.77864622,
+      "F1": 0.38834556,
+      "balanced_accuracy": 0.70153522,
+      "pct_predichos_yes": 0.24494912
+    }
+  },
+  "comparacion_auc_modelos": [
+    {
+      "modelo": "A: sólo educación",
+      "auc_test": 0.56157592,
+      "auc_ic95_inf": 0.54776928,
+      "auc_ic95_sup": 0.57538255,
+      "delong_p_vs_final": 3.07660819e-117
+    },
+    {
+      "modelo": "Completo crudo",
+      "auc_test": 0.7589478,
+      "auc_ic95_inf": 0.74520736,
+      "auc_ic95_sup": 0.77268825,
+      "delong_p_vs_final": 0.00532842
+    },
+    {
+      "modelo": "Completo transformado",
+      "auc_test": 0.76292502,
+      "auc_ic95_inf": 0.74931157,
+      "auc_ic95_sup": 0.77653847,
+      "delong_p_vs_final": 0.40986832
+    },
+    {
+      "modelo": "Stepwise AIC",
+      "auc_test": 0.76245297,
+      "auc_ic95_inf": 0.74884065,
+      "auc_ic95_sup": 0.7760653,
+      "delong_p_vs_final": 0.16598589
+    },
+    {
+      "modelo": "LASSO penalizado lambda.min",
+      "auc_test": 0.76308549,
+      "auc_ic95_inf": 0.74947807,
+      "auc_ic95_sup": 0.77669292,
+      "delong_p_vs_final": 0.4656732
+    },
+    {
+      "modelo": "LASSO penalizado lambda.1se",
+      "auc_test": 0.76044094,
+      "auc_ic95_inf": 0.74679106,
+      "auc_ic95_sup": 0.77409082,
+      "delong_p_vs_final": 0.03284258
+    },
+    {
+      "modelo": "FINAL: GLM con vars LASSO lambda.1se",
+      "auc_test": 0.76370382,
+      "auc_ic95_inf": 0.75018895,
+      "auc_ic95_sup": 0.77721869,
+      "delong_p_vs_final": null
+    }
+  ],
+  "lift": {
+    "tasa_base_test": 0.1169444,
+    "lift_decil1": 3.91320239,
+    "tasa_decil1": 0.45762712,
+    "captura_top10": 0.39155107,
+    "captura_top20": 0.5517024,
+    "captura_top30": 0.64691047,
+    "captura_top50": 0.80327869
+  },
+  "negocio": {
+    "supuestos": [
+      {
+        "parametro": "coste_por_llamada_eur",
+        "valor": 5,
+        "estado": "supuesto — verificar",
+        "descripcion": "Coste operativo medio de un contacto telefónico"
+      },
+      {
+        "parametro": "margen_por_suscripcion_eur",
+        "valor": 100,
+        "estado": "supuesto — verificar",
+        "descripcion": "Valor/margen esperado de un depósito a plazo contratado"
+      },
+      {
+        "parametro": "base_clientes_campana",
+        "valor": 45211,
+        "estado": "dato (tamaño del dataset)",
+        "descripcion": "Clientes sobre los que se escala el escenario"
+      }
+    ],
+    "umbral_rentabilidad_prob": 0.05,
+    "pct_llamado_beneficio_maximo": 0.70004424,
+    "beneficio_maximo_eur": 316800.0315989,
+    "beneficio_llamar_a_todos_eur": 302662.34257484
+  },
+  "notes": ["Se elimina `duration` (duración de la llamada): sólo se conoce después de la llamada y predice casi perfectamente y=0 cuando vale 0 — fuga de información (leakage).", "Sin NA explícitos, pero hay categorías 'unknown': job=288, education=1857, contact=13020, poutcome=36959. Se tratan como una categoría más (no se imputan).", "Clases desbalanceadas: tasa de suscripción = 11.70% (5289 de 45211). Un clasificador trivial 'todos no' tiene accuracy 88.3%: la accuracy no es buena métrica; usar AUC, sensibilidad/especificidad, lift.", "pdays = -1 significa 'nunca contactado'; coincide exactamente con previous = 0 y (salvo 5 casos) con poutcome = 'unknown'. Usar pdays tal cual mezcla un código centinela con días. Se crea el indicador nunca_contactado y pdays_log = log(1+pdays) sólo para contactados (0 si nunca). Los 5 casos poutcome='unknown' con contacto previo se recodifican a 'other'. El indicador nunca_contactado sustituye a la dummy poutcome_unknown (serían idénticas).", "Asimetría: balance 8.4 (máx 102.127 €, mín -8.019 €) → winsorizado 3.06; campaign 4.9 → log 0.79; previous 41.8 → log1p 2.52. Sin transformar, unos pocos valores extremos dominan la pendiente logit.", "Categorías de referencia (drop-first alfabético): job=admin., marital=divorced, education=primary, default=no, housing=no, loan=no, contact=cellular, month=apr, poutcome=failure. Diseño transformado: 42 predictores.", "Chequeo de confusión con education_tertiary: β_A=0.617 (OR 1.85) → β_completo=0.258 (OR 1.29), cambio -58% (hay confusión al criterio del 10%).", "LASSO (lambda.1se) seleccionó edad2 pero no age; por el principio jerárquico se añade age al modelo final (si no, la U de la edad quedaría forzada a ser simétrica en torno a 40 años).", "LR modelo final vs. completo transformado: χ²=44.8, gl=14, p<0.001 — con n=31649 las 14 variables excluidas son conjuntamente significativas, pero la ganancia predictiva es nula (ver comparacion_modelos.csv: AUC test y DeLong). Se prioriza parsimonia (criterio lambda.1se); compárese también el BIC.", "nunca_contactado no entra en el modelo final: la categoría de referencia de poutcome pasa a ser 'failure + nunca contactado' conjuntamente; interpretar poutcome_success/other frente a ese grupo.", "GVIF (car::vif con factores completos): máx. GVIF^(1/(2·gl)) en el modelo final = 2.22 (previous_log); al cuadrado = 4.91, justo bajo el umbral habitual de 5 (previous_log comparte información con poutcome: ambos describen campañas previas). Colinealidad moderada, sin impacto en la predicción.", "Hosmer–Lemeshow (10 grupos, manual; ResourceSelection no instalado): train χ²=77.85 (gl=8, p<0.001), test χ²=29.24 (gl=8, p<0.001). Con n≈31649 el test tiene mucha potencia: desviaciones pequeñas salen significativas; mirar también la tabla/gráfico de calibración.", "Escenario de negocio con supuestos (coste llamada 5 €, margen por suscripción 100 €: supuesto — verificar). Umbral de rentabilidad: llamar si P(yes) > coste/margen = 0.050. Cambiar supuestos_negocio.csv cambia el decil óptimo.", "El dataset es de campañas 2008–2010 (Portugal, crisis financiera); 'month' y 'contact' reflejan el calendario/canal de la campaña, no sólo rasgos del cliente: su efecto puede no trasladarse a campañas futuras."]
+}

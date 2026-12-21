@@ -70,6 +70,9 @@
         <div><dt><span class="en">Data</span><span class="es">Datos</span></dt><dd><span class="en">FICO HELOC, 9,682 applicants</span><span class="es">FICO HELOC, 9.682 solicitantes</span></dd></div> <!-- dataset -->
         <div><dt><span class="en">Team</span><span class="es">Equipo</span></dt><dd><span class="en">Individual</span><span class="es">Individual</span></dd></div> <!-- who did it -->
       </dl> <!-- end facts -->
+      <div class="actions"> <!-- links for this project -->
+        <a class="btn btn-ghost" href="https://github.com/benebagoyo/benebagoyo.github.io/tree/main/code/heloc-credit-risk"><span class="en">View code</span><span class="es">Ver código</span></a> <!-- opens this project's code folder on GitHub -->
+      </div> <!-- end links -->
     </section> <!-- end top section -->
     <figure class="case-cover glass"> <!-- cover chart: the project's key result -->
       <svg class="chart" viewBox="0 0 960 380" role="img" data-aria-en="Probability of default by external risk score" data-aria-es="Probabilidad de impago según la puntuación externa"> <!-- chart; its spoken name switches with the language -->
@@ -144,7 +147,7 @@
           <h2><span class="en">Approach</span><span class="es">Enfoque</span></h2> <!-- section heading -->
           <ol> <!-- steps, in order -->
             <li><span class="en">Checked that each variable separates good and bad payers: Welch t-tests were significant for all three (p < 0.001).</span><span class="es">Comprobé que cada variable separa a buenos y malos pagadores: los t-test de Welch fueron significativos para las tres (p < 0,001).</span></li> <!-- step 1 -->
-            <li><span class="en">Tested the delinquency history with a chi-square test (χ² = 757.7, 8 df) and grouped its categories into four risk levels with dummy variables.</span><span class="es">Contrasté el historial de morosidad con un test chi-cuadrado (χ² = 757,7, 8 gl) y agrupé sus categorías en cuatro niveles de riesgo con variables dummy.</span></li> <!-- step 2 -->
+            <li><span class="en">Tested the delinquency history with a chi-square test (χ² = 757.6, 8 df) which showed a clear link to default; I left it out to keep the model to three numeric variables.</span><span class="es">Contrasté el historial de morosidad con un test chi-cuadrado (χ² = 757,6, 8 gl) que mostró una asociación clara con el impago; lo dejé fuera para mantener el modelo en tres variables numéricas.</span></li> <!-- step 2 -->
             <li><span class="en">Ruled out multicollinearity: every variance inflation factor was below 1.7.</span><span class="es">Descarté multicolinealidad: todos los factores de inflación de la varianza fueron menores que 1,7.</span></li> <!-- step 3 -->
             <li><span class="en">Fitted the logistic regression by Newton–Raphson in Python and reproduced the same coefficients in SPSS.</span><span class="es">Ajusté la regresión logística por Newton–Raphson en Python y reproduje los mismos coeficientes en SPSS.</span></li> <!-- step 4 -->
             <li><span class="en">Estimated bootstrap confidence intervals on the training set, then evaluated discrimination and calibration on the test set.</span><span class="es">Estimé intervalos de confianza bootstrap en entrenamiento y evalué la discriminación y la calibración en el conjunto de prueba.</span></li> <!-- step 5 -->
@@ -271,7 +274,7 @@
         <section id="next-steps"> <!-- section: Limitations and next steps -->
           <h2><span class="en">Limitations and next steps</span><span class="es">Limitaciones y próximos pasos</span></h2> <!-- section heading -->
           <p class="en">The cut-off is a business decision. Lowering it from 0.5 to 0.3 catches 92% of defaulters but approves only 44% of good payers, so the right choice depends on what a missed default costs compared with a lost customer.</p><p class="es">El umbral es una decisión de negocio. Bajarlo de 0,5 a 0,3 detecta el 92 % de los morosos pero solo aprueba al 44 % de los buenos pagadores, así que la elección depende de cuánto cuesta un impago no detectado frente a un cliente perdido.</p> <!-- paragraph -->
-          <p class="en">Next, I would add the grouped delinquency history to the model, build a points-based scorecard with weight-of-evidence binning, and compare it with a gradient-boosted model to see how much accuracy the simpler model gives up.</p><p class="es">Como siguiente paso, añadiría al modelo el historial de morosidad agrupado, construiría una scorecard por puntos con agrupación weight of evidence y la compararía con un modelo de gradient boosting para ver cuánta precisión sacrifica el modelo simple.</p> <!-- paragraph -->
+          <p class="en">Next, I would add the delinquency history to the model, build a points-based scorecard with weight-of-evidence binning, and compare it with a gradient-boosted model to see how much accuracy the simpler model gives up.</p><p class="es">Como siguiente paso, añadiría al modelo el historial de morosidad, construiría una scorecard por puntos con agrupación weight of evidence y la compararía con un modelo de gradient boosting para ver cuánta precisión sacrifica el modelo simple.</p> <!-- paragraph -->
         </section> <!-- end Limitations and next steps -->
       </article> <!-- end write-up -->
     </div> <!-- end body -->
