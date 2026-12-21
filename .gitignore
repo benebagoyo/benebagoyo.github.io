@@ -1,0 +1,6 @@
+# datos descargados: no se publican
+code/*/data/
+# archivo que R crea al dibujar
+Rplots.pdf
+# copias automáticas de Jupyter
+.ipynb_checkpoints/

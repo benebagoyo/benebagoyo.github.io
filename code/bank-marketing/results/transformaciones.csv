@@ -1,0 +1,6 @@
+variable,transformacion,asimetria_original,asimetria_transformada
+balance,"winsorización p1–p99 de train [-645, 13072] € y escala en miles (balance_w_k); admite negativos, por eso no log",8.359753581631955,3.059400992582451
+campaign,log(campaign) con tope en p99 de train (17 llamadas),4.898325118430306,0.7904557136585652
+previous,log(1+previous),41.843677769819486,2.5159994900682268
+pdays,indicador nunca_contactado + log(1+pdays) para contactados,0.6928878926025943,-2.3052737378795745
+age,se añade edad2 = ((edad−40)/10)^2 para capturar la forma en U (jóvenes y mayores suscriben más),0.6847724849368927,

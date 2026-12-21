@@ -1,0 +1,30 @@
+modelo,variable,GVIF,gl,GVIF_ajustado,GVIF_ajustado_al_cuadrado
+completo transformado (factores),pdays_log,40.14635054742465,1,6.336114783321452,40.14635054742465
+completo transformado (factores),previous_log,4.926602268862958,1,2.219595068669724,4.926602268862958
+completo transformado (factores),poutcome,47.298920402435655,3,1.9016994082252907,3.616460639244421
+completo transformado (factores),age,2.682788202496231,1,1.6379219158727412,2.682788202496231
+completo transformado (factores),edad2,2.414304280629489,1,1.5538031666300236,2.414304280629489
+completo transformado (factores),housing,1.3982293239094128,1,1.1824674726644335,1.3982293239094128
+completo transformado (factores),contact,1.9369618390092724,2,1.1797235965036026,1.391747764147395
+completo transformado (factores),day,1.341369353279014,1,1.1581750097800478,1.3413693532790139
+completo transformado (factores),education,2.3187032480856793,3,1.1504670773143695,1.3235744959842675
+completo transformado (factores),marital,1.5136563011424606,2,1.109192229091077,1.2303074010760322
+completo transformado (factores),job,5.2296432544089795,11,1.078096959172846,1.1622930533777371
+completo transformado (factores),campaign_log,1.1325100463484603,1,1.0641945528654337,1.1325100463484605
+completo transformado (factores),month,3.81069112703884,11,1.0626965271087214,1.1293239087289375
+completo transformado (factores),balance_w_k,1.0678725004564742,1,1.0333791658711116,1.0678725004564742
+completo transformado (factores),loan,1.0620501732763716,1,1.030558185293956,1.0620501732763719
+completo transformado (factores),default,1.015058362545823,1,1.007501048409292,1.0150583625458227
+final (variables del modelo final como factores completos),previous_log,4.907410233481001,1,2.2152675309047893,4.907410233481002
+final (variables del modelo final como factores completos),age,2.6843489787713586,1,1.6383982967433037,2.6843489787713586
+final (variables del modelo final como factores completos),edad2,2.415598435529863,1,1.5542195583410547,2.4155984355298634
+final (variables del modelo final como factores completos),poutcome,5.249902039898029,3,1.3183332327122843,1.738002512473622
+final (variables del modelo final como factores completos),housing,1.3896434161132298,1,1.178831377302636,1.3896434161132296
+final (variables del modelo final como factores completos),contact,1.906114993283402,2,1.1749983976786853,1.380621234547478
+final (variables del modelo final como factores completos),education,2.314764686452424,3,1.1501411483147395,1.3228246610467476
+final (variables del modelo final como factores completos),marital,1.5124426151714514,2,1.1089698179631102,1.2298140571531337
+final (variables del modelo final como factores completos),job,5.206269940423568,11,1.0778774708172285,1.1618198420953454
+final (variables del modelo final como factores completos),campaign_log,1.10219391560991,1,1.0498542354107594,1.1021939156099103
+final (variables del modelo final como factores completos),month,2.847925051678887,11,1.0487220246567965,1.0998178850002505
+final (variables del modelo final como factores completos),balance_w_k,1.0644876848752498,1,1.0317401246802655,1.0644876848752498
+final (variables del modelo final como factores completos),loan,1.058678335374426,1,1.0289209568156468,1.058678335374426
